@@ -1,0 +1,32 @@
+[
+    {
+        "ID": 1,
+        "name": "wlt",
+        "stocks": [
+            {
+                "ticker": "NVDA",
+                "quantity": 20.0,
+                "average_price": 198.12100219726562
+            }
+        ],
+        "cryptos": [
+            {
+                "ticker": "ETH-USD",
+                "quantity": 12.23,
+                "average_price": 4111.51904296875
+            },
+            {
+                "ticker": "BTC-USD",
+                "quantity": 0.7,
+                "average_price": 114344.1484375
+            },
+            {
+                "ticker": "SOL-USD",
+                "quantity": 5.0,
+                "average_price": 200.49630737304688
+            }
+        ],
+        "balance": 14710.316617431643,
+        "total_invested": 135289.68338256836
+    }
+]
